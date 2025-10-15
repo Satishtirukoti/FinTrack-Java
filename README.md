@@ -1,12 +1,18 @@
-# FinTrack Java 💰
-A personal finance management console app built with Java.
+# 💰 FinTrack Java
 
-## Features
-- Track income and expenses
-- Manage investments and mutual funds
-- Simple financial analysis
+> A simple, yet powerful **Personal Finance Management** console application built with Java — track your income, expenses, and investments easily!
 
-## Run Locally
-```bash
-javac *.java
-java FinanceTrackerApp
+---
+
+## 🚀 Features
+
+✅ Add, view, and manage **income** and **expenses**  
+✅ Track **stocks**, **mutual funds**, and **investments**  
+✅ Analyze your **financial summary** and portfolio  
+✅ Modular and object-oriented Java design  
+✅ Lightweight — runs directly in the terminal  
+
+---
+
+## 🧠 Project Structure
+
